@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "B96AEDB6-7CD1-4AE1-8205-7E8FBF0E5193", "criteria": "cpe:2.3:a:net-snmp:net-snmp:*:*:*:*:*:*:*:*", "versionStartIncluding": "5.10.pre1", "versionEndExcluding": "5.10.pre3", "lastModified": "2026-11-28T17:31:11.710", "created": "2026-11-28T17:31:11.710", "status": "Active"}}
