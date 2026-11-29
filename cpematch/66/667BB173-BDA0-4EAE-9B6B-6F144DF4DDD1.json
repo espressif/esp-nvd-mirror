@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "667BB173-BDA0-4EAE-9B6B-6F144DF4DDD1", "criteria": "cpe:2.3:a:pingidentity:pingauthorize:*:*:*:*:*:*:*:*", "versionStartIncluding": "11.1", "versionEndExcluding": "11.1.0.1", "lastModified": "2026-11-29T11:15:36.493", "created": "2026-11-29T11:15:36.493", "status": "Active"}}
