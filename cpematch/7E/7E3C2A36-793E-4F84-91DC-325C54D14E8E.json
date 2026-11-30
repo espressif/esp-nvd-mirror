@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "7E3C2A36-793E-4F84-91DC-325C54D14E8E", "criteria": "cpe:2.3:a:codesys:control_for_pfc200_sl:*:*:*:*:*:*:*:*", "versionStartIncluding": "4.21.0.0", "versionEndExcluding": "4.24.0.0", "lastModified": "2026-11-30T09:31:35.070", "created": "2026-11-30T09:31:35.070", "status": "Active"}}

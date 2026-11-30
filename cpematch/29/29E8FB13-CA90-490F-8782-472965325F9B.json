@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "29E8FB13-CA90-490F-8782-472965325F9B", "criteria": "cpe:2.3:a:codesys:control_for_iot2000_sl:*:*:*:*:*:*:*:*", "versionStartIncluding": "4.21.0.0", "versionEndExcluding": "4.24.0.0", "lastModified": "2026-11-30T09:31:35.070", "created": "2026-11-30T09:31:35.070", "status": "Active"}}

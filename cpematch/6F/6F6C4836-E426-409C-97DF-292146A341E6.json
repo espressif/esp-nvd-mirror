@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "6F6C4836-E426-409C-97DF-292146A341E6", "criteria": "cpe:2.3:a:apache:openmeetings_docker:*:*:*:*:*:*:*:*", "versionStartIncluding": "5.1.0", "versionEndExcluding": "9.2.0", "lastModified": "2026-11-30T08:24:16.223", "created": "2026-11-30T08:24:16.223", "status": "Active"}}

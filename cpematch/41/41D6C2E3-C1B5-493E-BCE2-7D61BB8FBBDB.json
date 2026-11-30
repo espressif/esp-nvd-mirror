@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "41D6C2E3-C1B5-493E-BCE2-7D61BB8FBBDB", "criteria": "cpe:2.3:a:codesys:virtual_control_sl:*:*:*:*:*:*:*:*", "versionStartIncluding": "4.8.0.0", "versionEndExcluding": "4.24.0.0", "lastModified": "2026-11-30T09:54:25.193", "created": "2026-11-30T09:54:25.193", "status": "Active"}}

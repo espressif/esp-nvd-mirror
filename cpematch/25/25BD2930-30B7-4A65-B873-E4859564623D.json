@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "25BD2930-30B7-4A65-B873-E4859564623D", "criteria": "cpe:2.3:a:codesys:runtime_toolkit:*:*:*:*:*:*:*:*", "versionStartIncluding": "3.5.22.0", "versionEndExcluding": "3.5.22.50", "lastModified": "2026-11-30T09:31:35.070", "created": "2026-11-30T09:31:35.070", "status": "Active"}}
