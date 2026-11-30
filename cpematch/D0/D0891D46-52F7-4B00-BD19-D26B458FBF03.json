@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "D0891D46-52F7-4B00-BD19-D26B458FBF03", "criteria": "cpe:2.3:a:http_message_signature_project:http_message_signature:*:*:*:*:*:*:*:*", "versionStartIncluding": "0.1.0", "versionEndExcluding": "0.1.1", "lastModified": "2026-11-29T23:25:18.467", "created": "2026-11-29T23:25:18.467", "status": "Active"}}
