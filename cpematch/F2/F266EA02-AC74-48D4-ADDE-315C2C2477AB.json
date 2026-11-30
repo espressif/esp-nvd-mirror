@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "F266EA02-AC74-48D4-ADDE-315C2C2477AB", "criteria": "cpe:2.3:a:gitlab.com:findbin-libs:*:*:*:*:*:*:*:*", "versionStartIncluding": "4.1.0", "versionEndExcluding": "5.4.0", "lastModified": "2026-11-30T01:29:02.090", "created": "2026-11-30T01:29:02.090", "status": "Active"}}
