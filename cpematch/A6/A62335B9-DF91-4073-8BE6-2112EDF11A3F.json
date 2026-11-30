@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "A62335B9-DF91-4073-8BE6-2112EDF11A3F", "criteria": "cpe:2.3:a:apache:skywalking_banyandb:*:*:*:*:*:*:*:*", "versionStartIncluding": "0.11.0", "versionEndExcluding": "0.11.1", "lastModified": "2026-11-30T10:43:43.613", "created": "2026-11-30T10:43:43.613", "status": "Active"}}
