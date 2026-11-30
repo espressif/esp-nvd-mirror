@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "4CE67427-9208-4A3C-893E-B2BFEFF9A4D9", "criteria": "cpe:2.3:o:linux:linux_kernel:*:*:*:*:*:*:*:*", "versionStartIncluding": "7.4-rc1", "versionEndExcluding": "7.4-rc1", "lastModified": "2026-11-30T15:10:35.423", "created": "2026-11-30T15:10:35.423", "status": "Active"}}

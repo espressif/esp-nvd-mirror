@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "4929F711-07F6-4FC5-8AB2-A851FE65AA95", "criteria": "cpe:2.3:a:tanium:core_mssql:*:*:*:*:*:*:*:*", "versionStartIncluding": "7.4", "versionEndExcluding": "7.4.10", "lastModified": "2026-11-30T15:51:14.053", "created": "2026-11-30T15:45:28.613", "status": "Inactive"}}
