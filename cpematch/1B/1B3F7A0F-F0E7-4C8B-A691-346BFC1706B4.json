@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "1B3F7A0F-F0E7-4C8B-A691-346BFC1706B4", "criteria": "cpe:2.3:a:fasterxml:jackson-dataformat-avro:*:*:*:*:*:*:*:*", "versionStartIncluding": "3.2.0", "versionEndExcluding": "3.2.4", "lastModified": "2026-12-01T16:48:33.733", "created": "2026-12-01T16:48:33.733", "status": "Active"}}

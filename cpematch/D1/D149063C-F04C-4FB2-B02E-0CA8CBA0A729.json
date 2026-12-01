@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "D149063C-F04C-4FB2-B02E-0CA8CBA0A729", "criteria": "cpe:2.3:a:fasterxml:jackson-core:*:*:*:*:*:*:*:*", "versionStartIncluding": "3.2.0", "versionEndExcluding": "3.2.4", "lastModified": "2026-12-01T17:34:16.297", "created": "2026-12-01T17:34:16.297", "status": "Active"}}
