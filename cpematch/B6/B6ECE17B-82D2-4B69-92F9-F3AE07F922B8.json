@@ -1,1 +1,1 @@
-{"matchString": {"matchCriteriaId": "B6ECE17B-82D2-4B69-92F9-F3AE07F922B8", "criteria": "cpe:2.3:a:cisco:identity_services_engine:3.1:patch12:*:*:*:*:*:*", "lastModified": "2026-11-30T17:44:26.227", "created": "2026-11-30T17:44:26.227", "status": "Active"}}
+{"matchString": {"matchCriteriaId": "B6ECE17B-82D2-4B69-92F9-F3AE07F922B8", "criteria": "cpe:2.3:a:cisco:identity_services_engine:3.1:patch12:*:*:*:*:*:*", "lastModified": "2026-12-01T03:00:00.197", "created": "2026-11-30T17:44:26.227", "status": "Inactive"}}
