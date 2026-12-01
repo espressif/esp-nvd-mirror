@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "6B090D7D-1B61-4111-B339-118AEBE4C6EC", "criteria": "cpe:2.3:a:blackduck:cloud_native_coverity:*:*:*:*:*:*:*:*", "versionStartIncluding": "0", "versionEndExcluding": "2026.9.1", "lastModified": "2026-11-30T22:35:46.867", "created": "2026-11-30T22:35:46.867", "status": "Active"}}
