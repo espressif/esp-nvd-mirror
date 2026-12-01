@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "6FBADE8A-87E7-42E0-BF94-644CE50D413E", "criteria": "cpe:2.3:a:oracle:management_pack:*:*:*:*:*:goldengate:*:*", "versionStartIncluding": "13.4.1.0.1", "versionEndIncluding": "13.5.2.0.6", "lastModified": "2026-12-01T20:14:13.013", "created": "2026-12-01T20:14:13.013", "status": "Active"}}
