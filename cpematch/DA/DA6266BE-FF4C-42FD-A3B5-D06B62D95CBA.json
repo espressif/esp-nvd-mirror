@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "DA6266BE-FF4C-42FD-A3B5-D06B62D95CBA", "criteria": "cpe:2.3:a:neo4j:apoc_extended:*:*:*:*:*:*:*:*", "versionStartIncluding": "2026.01.0", "versionEndExcluding": "2026.10.0", "lastModified": "2026-12-02T16:56:13.447", "created": "2026-12-02T16:56:13.447", "status": "Active"}}

@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "D9A7A9EE-6E6C-4BA6-8983-88D9D0C5C439", "criteria": "cpe:2.3:a:fastify:busboy:*:*:*:*:*:*:*:*", "versionStartIncluding": "1.0.0", "versionEndExcluding": "3.2.7", "lastModified": "2026-12-02T17:08:31.040", "created": "2026-12-02T17:08:31.040", "status": "Active"}}

@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "7DFB45A0-A96A-4F6F-8C3C-86960B01E239", "criteria": "cpe:2.3:a:apache:tinkerpop:*:*:*:*:*:*:*:*", "versionStartIncluding": "3.8.0", "versionEndExcluding": "3.8.2", "lastModified": "2026-12-02T16:56:06.870", "created": "2026-12-02T16:56:06.870", "status": "Active"}}
