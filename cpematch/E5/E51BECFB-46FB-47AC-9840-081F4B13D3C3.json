@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "E51BECFB-46FB-47AC-9840-081F4B13D3C3", "criteria": "cpe:2.3:a:oracle:graalvm:21.3.19.1:*:*:*:*:*:*:*", "lastModified": "2026-12-02T15:15:11.813", "created": "2026-09-16T20:30:53.053", "status": "Active", "matches": [{"cpeName": "cpe:2.3:a:oracle:graalvm:21.3.19.1:*:*:*:enterprise:*:*:*", "cpeNameId": "258034EF-540C-415F-904D-46DC4B231713"}]}}

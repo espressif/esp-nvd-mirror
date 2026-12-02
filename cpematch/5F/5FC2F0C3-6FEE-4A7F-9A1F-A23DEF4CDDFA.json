@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "5FC2F0C3-6FEE-4A7F-9A1F-A23DEF4CDDFA", "criteria": "cpe:2.3:a:mfc:oauth2:*:*:*:*:*:typo3:*:*", "versionStartIncluding": "0", "versionEndExcluding": "4.4.1", "lastModified": "2026-12-02T14:43:51.177", "created": "2026-12-02T14:43:51.177", "status": "Active"}}
