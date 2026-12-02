@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "2FC0AE96-D09D-492E-9727-8F922449D8B0", "criteria": "cpe:2.3:o:watchguard:endpoint_security_firmware:*:*:*:*:*:*:*:*", "versionStartIncluding": "0", "versionEndExcluding": "8.00.26.00013", "lastModified": "2026-12-02T19:34:19.170", "created": "2026-12-02T19:34:19.170", "status": "Active"}}

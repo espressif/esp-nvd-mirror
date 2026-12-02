@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "ADA2CAC0-C2BE-439F-AE51-D7EB4F54B449", "criteria": "cpe:2.3:a:amazon:language_servers:*:*:*:*:*:*:*:*", "versionStartIncluding": "1.65.0", "versionEndExcluding": "1.78.0", "lastModified": "2026-12-02T18:47:46.903", "created": "2026-12-02T18:47:46.903", "status": "Active"}}

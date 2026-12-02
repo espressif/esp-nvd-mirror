@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "CEFB8270-8FED-45CC-A5B2-BFC349692269", "criteria": "cpe:2.3:a:watchguard:endpoint_security:*:*:*:*:*:*:*:*", "versionStartIncluding": "0", "versionEndExcluding": "8.00.26.00013", "lastModified": "2026-12-02T19:26:02.467", "cpeLastModified": "2026-12-02T19:26:02.467", "created": "2026-12-02T19:26:02.467", "status": "Active"}}
