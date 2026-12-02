@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "C13AB42E-0A44-4FFE-BE1C-DF91BE0FFA1D", "criteria": "cpe:2.3:a:ibm:db2:4.8:refresh_4:*:*:-:*:*:*", "lastModified": "2026-12-02T20:34:39.553", "created": "2025-08-14T18:28:06.187", "status": "Active", "matches": [{"cpeName": "cpe:2.3:a:ibm:db2:4.8:refresh_4:*:*:-:*:*:*", "cpeNameId": "ECDDB1DD-5BB6-4E4B-B88D-1EA5D4D74B5B"}]}}

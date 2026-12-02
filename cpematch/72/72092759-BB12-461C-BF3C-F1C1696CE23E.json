@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "72092759-BB12-461C-BF3C-F1C1696CE23E", "criteria": "cpe:2.3:a:docker:docker_sandboxes:*:*:*:*:*:*:*:*", "versionStartIncluding": "0.43.0", "versionEndExcluding": "0.55.0", "lastModified": "2026-12-02T21:03:53.100", "created": "2026-12-02T21:03:53.100", "status": "Active"}}

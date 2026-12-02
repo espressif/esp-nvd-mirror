@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "B8D79932-CBD6-4DF2-9360-504EA2ECA80C", "criteria": "cpe:2.3:a:kiali:kiali:*:*:*:*:*:*:*:*", "versionStartIncluding": "2.12.0", "versionEndExcluding": "2.17.17", "lastModified": "2026-12-02T21:25:11.003", "created": "2026-12-02T21:25:11.003", "status": "Active"}}
