@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "7B5C009E-7138-4C6E-9694-C2A716F15E1C", "criteria": "cpe:2.3:a:ibm:security_directory_integrator:*:*:*:*:*:*:*:*", "versionStartIncluding": "7.2.0.0", "versionEndIncluding": "7.2.0.15", "lastModified": "2026-12-02T23:24:19.023", "cpeLastModified": "2026-12-02T23:24:19.023", "created": "2026-12-02T23:24:19.023", "status": "Active"}}

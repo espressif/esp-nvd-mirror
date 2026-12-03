@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "45F9EA85-9B8A-427C-8DE2-A089F669BB0A", "criteria": "cpe:2.3:a:eclipse:mojarra:*:*:*:*:*:*:*:*", "versionStartIncluding": "5.0.0-m1", "versionEndExcluding": "5.0.0-m14", "lastModified": "2026-12-02T22:04:40.490", "created": "2026-12-02T22:04:40.490", "status": "Active"}}

@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "8198DE8D-67DD-4FE6-B243-1D6282D1E288", "criteria": "cpe:2.3:a:netty:netty-codec-haproxy:*:*:*:*:*:*:*:*", "versionStartIncluding": "4.1.49.final", "versionEndExcluding": "4.1.139.final", "lastModified": "2026-12-02T23:59:20.640", "created": "2026-12-02T23:59:20.640", "status": "Active"}}

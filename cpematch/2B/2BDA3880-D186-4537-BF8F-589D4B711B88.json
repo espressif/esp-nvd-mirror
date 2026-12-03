@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "2BDA3880-D186-4537-BF8F-589D4B711B88", "criteria": "cpe:2.3:a:netty:netty_codec_http2:*:*:*:*:*:*:*:*", "versionStartIncluding": "4.2.0.final", "versionEndExcluding": "4.2.19.final", "lastModified": "2026-12-02T23:47:56.627", "created": "2026-12-02T23:47:56.627", "status": "Active"}}

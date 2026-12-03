@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "4AC511D0-C280-4477-B593-4C5CE374CBF1", "criteria": "cpe:2.3:a:ibm:security_verify_directory_integrator:*:*:*:*:*:*:*:*", "versionStartIncluding": "11.0.0.0", "versionEndIncluding": "11.0.0.1", "lastModified": "2026-12-02T23:24:19.023", "created": "2026-12-02T23:24:19.023", "status": "Active"}}
