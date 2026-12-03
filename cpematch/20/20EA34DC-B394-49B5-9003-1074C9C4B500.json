@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "20EA34DC-B394-49B5-9003-1074C9C4B500", "criteria": "cpe:2.3:a:pivotal_software:spring_ldap:*:*:*:*:*:*:*:*", "versionStartIncluding": "3.2.0", "versionEndExcluding": "3.2.20", "lastModified": "2026-12-03T01:33:47.843", "created": "2026-12-03T01:33:47.843", "status": "Active"}}

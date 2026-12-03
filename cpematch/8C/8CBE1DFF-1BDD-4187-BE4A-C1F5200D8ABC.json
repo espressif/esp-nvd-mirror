@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "8CBE1DFF-1BDD-4187-BE4A-C1F5200D8ABC", "criteria": "cpe:2.3:a:vmware:spring_cloud_vault:*:*:*:*:*:*:*:*", "versionStartIncluding": "4.1.0", "versionEndExcluding": "4.1.2", "lastModified": "2026-12-03T00:34:31.580", "created": "2026-12-03T00:34:31.580", "status": "Active"}}
