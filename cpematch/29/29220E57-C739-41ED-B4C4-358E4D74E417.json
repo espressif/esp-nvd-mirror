@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "29220E57-C739-41ED-B4C4-358E4D74E417", "criteria": "cpe:2.3:a:hibernate:hibernate_orm:*:*:*:*:*:*:*:*", "versionStartIncluding": "8.0.0.alpha1", "versionEndExcluding": "8.0.0.cr2", "lastModified": "2026-12-03T11:14:59.007", "created": "2026-12-03T11:14:59.007", "status": "Active"}}
