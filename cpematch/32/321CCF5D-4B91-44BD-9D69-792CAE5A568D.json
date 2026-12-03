@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "321CCF5D-4B91-44BD-9D69-792CAE5A568D", "criteria": "cpe:2.3:a:lfprojects:longhorn:*:*:*:*:*:*:*:*", "versionStartIncluding": "1.2.0", "versionEndExcluding": "1.2.3", "lastModified": "2026-12-03T21:31:57.950", "created": "2026-12-03T21:31:57.950", "status": "Active"}}
