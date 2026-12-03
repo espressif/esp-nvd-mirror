@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "15312A40-D93A-46B3-B130-354FE4349E06", "criteria": "cpe:2.3:a:grafana:amazon_managed_prometheus_datasource:*:*:*:*:*:*:*:*", "versionStartIncluding": "3.0.0", "versionEndExcluding": "3.3.5", "lastModified": "2026-12-03T18:24:38.783", "created": "2026-12-03T18:24:38.783", "status": "Active"}}

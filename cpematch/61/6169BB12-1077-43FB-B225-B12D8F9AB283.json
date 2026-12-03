@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "6169BB12-1077-43FB-B225-B12D8F9AB283", "criteria": "cpe:2.3:a:grafana:dynatrace_datasource:*:*:*:*:*:*:*:*", "versionStartIncluding": "3.1.4", "versionEndExcluding": "3.27.11", "lastModified": "2026-12-03T18:34:09.027", "created": "2026-12-03T18:34:09.027", "status": "Active"}}

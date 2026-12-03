@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "9286C45B-AE77-4797-A109-6E26CC91D8FE", "criteria": "cpe:2.3:a:grafana:opensearch_datasource:*:*:*:*:*:*:*:*", "versionStartIncluding": "2.19.0", "versionEndExcluding": "2.34.7", "lastModified": "2026-12-03T18:14:41.283", "created": "2026-12-03T18:14:41.283", "status": "Active"}}

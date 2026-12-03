@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "CDC5FCF7-B246-499A-8913-851482819B96", "criteria": "cpe:2.3:o:trustedfirmware:trusted_firmware-m:*:*:*:*:*:*:*:*", "versionStartIncluding": "2.2.0", "versionEndExcluding": "2.3.2", "lastModified": "2026-12-03T18:36:35.670", "created": "2026-12-03T18:36:35.670", "status": "Active"}}

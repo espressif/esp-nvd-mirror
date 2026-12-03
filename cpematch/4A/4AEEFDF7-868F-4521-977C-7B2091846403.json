@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "4AEEFDF7-868F-4521-977C-7B2091846403", "criteria": "cpe:2.3:a:microsoft:microsoft.data.sqlclient:*:*:*:*:*:*:*:*", "versionStartIncluding": "7.0", "versionEndIncluding": "7.0.3", "lastModified": "2026-12-03T18:18:04.337", "created": "2026-12-03T18:18:04.337", "status": "Active"}}

@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "054D7A7C-4554-41BB-BD5C-20092D4C6931", "criteria": "cpe:2.3:a:acronis:backup_plugin_for_cpanel_whm:*:*:*:*:*:whm:*:*", "versionStartIncluding": "1.9.4", "versionEndExcluding": "1.9.4.1022", "lastModified": "2026-12-03T19:05:52.590", "created": "2026-12-03T19:05:52.590", "status": "Active"}}

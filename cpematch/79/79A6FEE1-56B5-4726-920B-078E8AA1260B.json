@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "79A6FEE1-56B5-4726-920B-078E8AA1260B", "criteria": "cpe:2.3:a:grafana:azure_managed_prometheus_datasource:*:*:*:*:*:*:*:*", "versionStartIncluding": "1.0.0", "versionEndExcluding": "1.0.11", "lastModified": "2026-12-03T18:24:21.310", "created": "2026-12-03T18:24:21.310", "status": "Active"}}
