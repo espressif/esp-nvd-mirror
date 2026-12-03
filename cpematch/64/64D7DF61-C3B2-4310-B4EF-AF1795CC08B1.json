@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "64D7DF61-C3B2-4310-B4EF-AF1795CC08B1", "criteria": "cpe:2.3:a:ibm:cognos_analytics_cartridge_for_ibm_cloud_pak_for_data:*:*:*:*:*:*:*:*", "versionStartIncluding": "5.0", "versionEndExcluding": "5.3.1 patch 15", "lastModified": "2026-12-03T04:23:37.267", "created": "2026-12-03T04:23:37.267", "status": "Active"}}

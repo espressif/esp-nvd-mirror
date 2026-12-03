@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "7AC56B4B-E791-4E0A-B6B0-D042952AAC29", "criteria": "cpe:2.3:a:ibm:process_mining:*:*:*:*:*:*:*:*", "versionStartIncluding": "2.0.0", "versionEndIncluding": "2.2.1 interim fix 001", "lastModified": "2026-12-03T04:55:12.413", "cpeLastModified": "2026-12-03T04:55:12.413", "created": "2026-12-03T04:55:12.413", "status": "Active"}}
