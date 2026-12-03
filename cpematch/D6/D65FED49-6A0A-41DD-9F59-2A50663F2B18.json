@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "D65FED49-6A0A-41DD-9F59-2A50663F2B18", "criteria": "cpe:2.3:a:apache:knox:*:*:*:*:*:*:*:*", "versionStartIncluding": "0.14.0", "versionEndExcluding": "2.1.1", "lastModified": "2026-12-03T16:13:35.407", "created": "2026-12-03T16:13:35.407", "status": "Active"}}
