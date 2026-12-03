@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "70F19412-D4B1-4750-A747-30DB701D17A5", "criteria": "cpe:2.3:a:vmware:spring_cloud_netflix:*:*:*:*:*:*:*:*", "versionStartIncluding": "3.1.0", "versionEndExcluding": "3.1.10", "lastModified": "2026-12-03T06:24:06.003", "created": "2026-12-03T06:24:06.003", "status": "Active"}}

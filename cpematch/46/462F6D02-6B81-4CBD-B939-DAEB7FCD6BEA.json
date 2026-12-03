@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "462F6D02-6B81-4CBD-B939-DAEB7FCD6BEA", "criteria": "cpe:2.3:a:vmware:spring_cloud_kubernetes:*:*:*:*:*:*:*:*", "versionStartIncluding": "3.3.0", "versionEndExcluding": "3.3.5", "lastModified": "2026-12-03T06:25:02.793", "created": "2026-12-03T06:25:02.793", "status": "Active"}}
