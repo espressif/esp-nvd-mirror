@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "06F701F6-DF32-42CA-93E2-236EC3D829BE", "criteria": "cpe:2.3:a:laravel:framework:*:*:*:*:*:*:*:*", "versionStartIncluding": "13.0.0", "versionEndExcluding": "13.26.0", "lastModified": "2026-12-04T00:06:52.777", "created": "2026-12-04T00:06:52.777", "status": "Active"}}

@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "EFC51A17-979E-4002-97AD-CA7E227A3375", "criteria": "cpe:2.3:a:saltstack:salt:*:*:*:*:*:*:*:*", "versionStartIncluding": "3008.0", "versionEndExcluding": "3008.6", "lastModified": "2026-12-04T01:03:59.423", "created": "2026-12-04T01:03:59.423", "status": "Active"}}
