@@ -1,1 +1,1 @@
-{"matchString": {"matchCriteriaId": "78EC3447-7CFB-49D5-BDB4-AA6D91B09C3E", "criteria": "cpe:2.3:a:oracle:jre:27:*:*:*:*:*:*:*", "lastModified": "2026-11-30T18:18:45.150", "created": "2026-11-30T18:18:45.150", "status": "Active"}}
+{"matchString": {"matchCriteriaId": "78EC3447-7CFB-49D5-BDB4-AA6D91B09C3E", "criteria": "cpe:2.3:a:oracle:jre:27:*:*:*:*:*:*:*", "lastModified": "2026-12-04T14:32:50.263", "created": "2026-11-30T18:18:45.150", "status": "Active", "matches": [{"cpeName": "cpe:2.3:a:oracle:jre:27:*:*:*:*:*:*:*", "cpeNameId": "929A7525-493D-4BDE-AD20-1A7B78A3D502"}]}}

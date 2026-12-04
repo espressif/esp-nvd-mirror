@@ -1,1 +1,1 @@
-{"matchString": {"matchCriteriaId": "5186D643-F185-418D-9D32-454CC85976EA", "criteria": "cpe:2.3:a:microsoft:powershell:7.7:*:*:*:*:*:*:*", "lastModified": "2026-12-03T19:57:46.480", "created": "2026-12-03T19:57:46.480", "status": "Active"}}
+{"matchString": {"matchCriteriaId": "5186D643-F185-418D-9D32-454CC85976EA", "criteria": "cpe:2.3:a:microsoft:powershell:7.7:*:*:*:*:*:*:*", "lastModified": "2026-12-04T15:28:16.923", "created": "2026-12-03T19:57:46.480", "status": "Inactive"}}

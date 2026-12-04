@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "5969A1F2-15A1-47FD-9A55-AE8BD3FBB2F4", "criteria": "cpe:2.3:a:microsoft:powershell_core:*:*:*:*:*:*:*:*", "versionStartIncluding": "7.6", "versionEndExcluding": "7.6.10", "lastModified": "2026-12-04T15:34:54.920", "created": "2026-12-04T15:28:16.923", "status": "Active"}}
