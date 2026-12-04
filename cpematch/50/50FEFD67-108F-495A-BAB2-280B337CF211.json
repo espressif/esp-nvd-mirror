@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "50FEFD67-108F-495A-BAB2-280B337CF211", "criteria": "cpe:2.3:a:veeam:agent_for_linux:*:*:*:*:*:*:*:*", "versionStartIncluding": "13.0", "versionEndExcluding": "13.1.2", "lastModified": "2026-12-04T02:34:47.117", "created": "2026-12-04T02:34:47.117", "status": "Active"}}

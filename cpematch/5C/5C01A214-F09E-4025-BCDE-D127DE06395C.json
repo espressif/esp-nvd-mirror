@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "5C01A214-F09E-4025-BCDE-D127DE06395C", "criteria": "cpe:2.3:a:citeum:opencti:*:*:*:*:*:*:*:*", "versionStartIncluding": "7.260811.0-lts.0", "versionEndExcluding": "7.260811.0-lts.2", "lastModified": "2026-12-04T02:28:10.320", "created": "2026-12-04T02:28:10.320", "status": "Active"}}

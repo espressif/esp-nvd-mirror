@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "944A045A-AFE3-4A58-B4CC-D69528F83FD2", "criteria": "cpe:2.3:a:openstack:nova:*:*:*:*:*:*:*:*", "versionStartIncluding": "34.0.0", "versionEndExcluding": "34.0.1", "lastModified": "2026-12-04T03:15:33.400", "created": "2026-12-04T03:15:33.400", "status": "Active"}}
