@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "88E5FE52-7D9E-4C38-98BF-7882DFB6746E", "criteria": "cpe:2.3:a:node-postgres:pg_protocol:*:*:*:*:*:*:*:*", "versionEndIncluding": "1.16.1", "lastModified": "2026-12-04T19:08:36.730", "created": "2026-12-04T19:08:36.730", "status": "Active"}}
