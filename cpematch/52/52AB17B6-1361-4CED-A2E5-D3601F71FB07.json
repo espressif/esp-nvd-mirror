@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "52AB17B6-1361-4CED-A2E5-D3601F71FB07", "criteria": "cpe:2.3:a:rabbitmq_project:amqp10_client:*:*:*:*:*:*:*:*", "versionStartIncluding": "4.3.0", "versionEndExcluding": "4.3.7", "lastModified": "2026-12-04T21:29:11.467", "created": "2026-12-04T21:29:11.467", "status": "Active"}}
