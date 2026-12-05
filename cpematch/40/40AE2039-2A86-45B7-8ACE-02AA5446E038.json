@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "40AE2039-2A86-45B7-8ACE-02AA5446E038", "criteria": "cpe:2.3:a:postcss_project:postcss-selector-parser:*:*:*:*:*:*:*:*", "versionStartIncluding": "7.0.0", "versionEndExcluding": "7.1.8", "lastModified": "2026-12-05T01:32:18.243", "created": "2026-12-05T01:32:18.243", "status": "Active"}}

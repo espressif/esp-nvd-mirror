@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "E2C77B2B-54BF-4FD3-AE9D-400E39433A2B", "criteria": "cpe:2.3:a:ossc-db:pg_hint_plan:*:*:*:*:*:*:*:*", "versionStartIncluding": "0", "versionEndIncluding": "1.9.0", "lastModified": "2026-12-05T00:10:54.257", "created": "2026-12-05T00:10:54.257", "status": "Active"}}
