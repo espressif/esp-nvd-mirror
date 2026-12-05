@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "34C5C8BF-8A64-41BA-9F9D-095F8790A6D9", "criteria": "cpe:2.3:a:nodejs:undici:*:*:*:*:*:*:*:*", "versionStartIncluding": "7.30.1", "versionEndExcluding": "7.30.4", "lastModified": "2026-12-05T11:26:35.190", "cpeLastModified": "2026-12-05T11:26:35.190", "created": "2026-12-05T11:26:35.190", "status": "Active"}}
