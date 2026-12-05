@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "688C0BA3-83F9-426A-A62C-BEA720A06D5D", "criteria": "cpe:2.3:a:arista:terminattr:*:*:*:*:*:*:*:*", "versionStartIncluding": "v1.31.0", "versionEndExcluding": "v1.43.0", "lastModified": "2026-12-05T05:23:41.110", "created": "2026-12-05T05:23:41.110", "status": "Active"}}
