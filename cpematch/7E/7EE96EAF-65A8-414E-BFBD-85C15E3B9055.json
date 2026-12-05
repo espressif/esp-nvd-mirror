@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "7EE96EAF-65A8-414E-BFBD-85C15E3B9055", "criteria": "cpe:2.3:a:payloadcms:payload:*:*:*:*:*:*:*:*", "versionStartIncluding": "4.0.0-beta.1", "versionEndExcluding": "4.0.0-beta.12", "lastModified": "2026-12-04T23:20:43.300", "created": "2026-12-04T23:20:43.300", "status": "Active"}}

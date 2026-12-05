@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "3799431A-628D-4B6D-96DC-160EC54D8A45", "criteria": "cpe:2.3:a:libp2p:kad-dht:*:*:*:*:*:*:*:*", "versionStartIncluding": "0", "versionEndIncluding": "16.4.11", "lastModified": "2026-12-04T23:21:14.023", "created": "2026-12-04T23:21:14.023", "status": "Active"}}
