@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "1C9AD5F5-1E1A-4B9F-A2A9-C0488960B6AA", "criteria": "cpe:2.3:a:langchain4j_project:langchain4j-mariadb:*:*:*:*:*:*:*:*", "versionStartIncluding": "1.12.1-beta21", "versionEndExcluding": "1.19.4-beta29", "lastModified": "2026-12-05T03:39:04.543", "created": "2026-12-05T03:39:04.543", "status": "Active"}}

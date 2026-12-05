@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "E082FECE-4414-47FA-B079-628C67A9B4C8", "criteria": "cpe:2.3:a:vllm:vllm:*:*:*:*:*:*:*:*", "versionStartIncluding": "0.32.0rc0", "versionEndExcluding": "0.34.0", "lastModified": "2026-12-05T02:54:35.937", "created": "2026-12-05T02:54:35.937", "status": "Active"}}

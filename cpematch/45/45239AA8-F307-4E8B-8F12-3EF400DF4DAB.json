@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "45239AA8-F307-4E8B-8F12-3EF400DF4DAB", "criteria": "cpe:2.3:a:langchain4j_project:langchain4j-pgvector:*:*:*:*:*:*:*:*", "versionStartIncluding": "1.20.0-beta30", "versionEndExcluding": "1.23.0-beta33", "lastModified": "2026-12-05T03:39:04.543", "created": "2026-12-05T03:39:04.543", "status": "Active"}}

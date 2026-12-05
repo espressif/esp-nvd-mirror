@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "704EDED7-F68F-4431-BAB8-5826B75FB2EB", "criteria": "cpe:2.3:a:langchain4j_project:langchain4j-milvus:*:*:*:*:*:*:*:*", "versionStartIncluding": "1.6.0-beta12", "versionEndExcluding": "1.11.12-beta19", "lastModified": "2026-12-05T03:39:04.543", "created": "2026-12-05T03:39:04.543", "status": "Active"}}

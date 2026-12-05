@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "10DD5325-9022-4508-AA2A-37ED2B6EEC0B", "criteria": "cpe:2.3:a:langchain4j_project:langchain4j-mongodb-atlas:*:*:*:*:*:*:*:*", "versionStartIncluding": "1.12.1-beta21", "versionEndExcluding": "1.19.4-beta29", "lastModified": "2026-12-05T03:39:04.543", "created": "2026-12-05T03:39:04.543", "status": "Active"}}
