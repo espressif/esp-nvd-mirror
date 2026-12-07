@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "6E52C3B1-0C6F-4EDB-A758-8D7175C1B4A3", "criteria": "cpe:2.3:a:microsoft:microsoft.aspnetcore.webutilitie:*:*:*:*:*:.net:*:*", "versionStartIncluding": "8.0.0", "versionEndExcluding": "8.0.34", "lastModified": "2026-12-07T18:00:52.483", "created": "2026-12-07T16:19:42.137", "status": "Inactive"}}
