@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "9FEE1CDE-CDC6-476C-A018-943B106A0C18", "criteria": "cpe:2.3:a:octopus:octopus_server:*:*:*:*:*:*:*:*", "versionStartIncluding": "2026.3.0", "versionEndExcluding": "2026.3.16213", "lastModified": "2026-12-07T00:25:11.943", "created": "2026-12-07T00:25:11.943", "status": "Active"}}
