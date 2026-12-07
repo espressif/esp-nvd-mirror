@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "CC766727-33B8-475B-9B58-0D5A85717018", "criteria": "cpe:2.3:a:microsoft:microsoft.testplatform.cli:*:*:*:*:*:*:*:*", "versionStartIncluding": "17.2.0", "versionEndExcluding": "17.3.4", "lastModified": "2026-12-07T19:00:54.917", "created": "2026-12-07T19:00:54.917", "status": "Active"}}

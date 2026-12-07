@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "6ED6B4D2-0E15-4B90-9374-E20762F3D8FE", "criteria": "cpe:2.3:a:microsoft:authentication_library:*:*:*:*:*:node.js:*:*", "versionEndExcluding": "7.1.0", "lastModified": "2026-12-07T18:38:18.880", "cpeLastModified": "2026-12-07T18:38:18.880", "created": "2026-12-07T18:38:18.880", "status": "Active"}}
