@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "0191A08C-7DF7-49B3-A61E-F79902097F6D", "criteria": "cpe:2.3:a:drupal:webhook_receiver:*:*:*:*:*:*:*:*", "versionStartIncluding": "0.0.0", "versionEndExcluding": "2.0.1", "lastModified": "2026-12-07T06:54:09.287", "created": "2026-12-07T06:54:09.287", "status": "Active"}}

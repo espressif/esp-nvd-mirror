@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "DBE6EF3C-FF1E-4D20-9360-68BF14CC33F4", "criteria": "cpe:2.3:a:drupal:simple_password_policy:*:*:*:*:*:drupal:*:*", "versionStartIncluding": "0.0.0", "versionEndExcluding": "1.1.5", "lastModified": "2026-12-07T07:14:26.077", "created": "2026-12-07T07:14:26.077", "status": "Active"}}
