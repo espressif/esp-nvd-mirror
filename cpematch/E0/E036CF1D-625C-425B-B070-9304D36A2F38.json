@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "E036CF1D-625C-425B-B070-9304D36A2F38", "criteria": "cpe:2.3:a:drupal:samlauth:*:*:*:*:*:*:*:*", "versionStartIncluding": "0.0.0", "versionEndExcluding": "3.16.0", "lastModified": "2026-12-07T05:56:23.120", "created": "2026-12-07T05:56:23.120", "status": "Active"}}

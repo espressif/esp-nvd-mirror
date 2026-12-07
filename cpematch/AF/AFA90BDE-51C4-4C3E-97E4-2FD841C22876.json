@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "AFA90BDE-51C4-4C3E-97E4-2FD841C22876", "criteria": "cpe:2.3:a:bojanz:openid_connect_\\/_oauth_client:*:*:*:*:*:*:*:*", "versionStartIncluding": "0.0.0", "versionEndExcluding": "1.7.0", "lastModified": "2026-12-07T05:43:43.643", "created": "2026-12-07T05:43:43.643", "status": "Active"}}

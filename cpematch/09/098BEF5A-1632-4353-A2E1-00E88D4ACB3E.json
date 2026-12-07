@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "098BEF5A-1632-4353-A2E1-00E88D4ACB3E", "criteria": "cpe:2.3:a:drupal:mail_safety:*:*:*:*:*:*:*:*", "versionStartIncluding": "2.2.0", "versionEndExcluding": "2.2.1", "lastModified": "2026-12-07T05:35:21.367", "created": "2026-12-07T05:35:21.367", "status": "Active"}}

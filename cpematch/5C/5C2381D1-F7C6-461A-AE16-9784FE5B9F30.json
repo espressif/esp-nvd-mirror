@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "5C2381D1-F7C6-461A-AE16-9784FE5B9F30", "criteria": "cpe:2.3:a:amazon:aws_healthomics_mcp_server:*:*:*:*:*:*:*:*", "versionStartIncluding": "0.0.9", "versionEndExcluding": "0.1.10", "lastModified": "2026-12-07T05:36:01.517", "created": "2026-12-07T05:36:01.517", "status": "Active"}}

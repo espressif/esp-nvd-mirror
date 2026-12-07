@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "D7131EB5-12CC-45A5-ABD8-067D5B93C8A9", "criteria": "cpe:2.3:a:drupal:email_otp_login:*:*:*:*:*:*:*:*", "versionStartIncluding": "0.0.0", "versionEndExcluding": "1.0.8", "lastModified": "2026-12-07T05:35:22.230", "created": "2026-12-07T05:35:22.230", "status": "Active"}}

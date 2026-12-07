@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "73A971B0-E3ED-441A-8965-A1E1C45481FC", "criteria": "cpe:2.3:a:drupal:openid_connect:*:*:*:*:*:*:*:*", "versionStartIncluding": "0.0.0", "versionEndExcluding": "1.7.0", "lastModified": "2026-12-07T05:54:06.470", "created": "2026-12-07T05:54:06.470", "status": "Active"}}

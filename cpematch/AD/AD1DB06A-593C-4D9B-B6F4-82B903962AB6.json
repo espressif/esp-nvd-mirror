@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "AD1DB06A-593C-4D9B-B6F4-82B903962AB6", "criteria": "cpe:2.3:a:ash-rs:ash:*:*:*:*:*:*:*:*", "versionStartIncluding": "2.17.22", "versionEndExcluding": "3.39.1", "lastModified": "2026-12-07T04:06:10.133", "created": "2026-12-07T04:06:10.133", "status": "Active"}}

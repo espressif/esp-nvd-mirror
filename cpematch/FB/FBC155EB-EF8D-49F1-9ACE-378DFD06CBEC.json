@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "FBC155EB-EF8D-49F1-9ACE-378DFD06CBEC", "criteria": "cpe:2.3:a:enterprisedb:edb_postgres_ai_agent_factory_for_aws_marketplace:*:*:*:*:*:*:*:*", "versionStartIncluding": "1.0", "versionEndExcluding": "1.4", "lastModified": "2026-12-07T04:46:13.170", "created": "2026-12-07T04:46:13.170", "status": "Active"}}
