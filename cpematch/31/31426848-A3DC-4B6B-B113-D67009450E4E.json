@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "31426848-A3DC-4B6B-B113-D67009450E4E", "criteria": "cpe:2.3:a:pydantic:pydantic_ai:*:*:*:*:*:*:*:*", "versionStartIncluding": "2.57.0", "versionEndExcluding": "2.60.0", "lastModified": "2026-12-07T10:24:40.347", "created": "2026-12-07T10:24:40.347", "status": "Active"}}
