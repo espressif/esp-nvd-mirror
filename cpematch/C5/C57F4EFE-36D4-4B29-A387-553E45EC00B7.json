@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "C57F4EFE-36D4-4B29-A387-553E45EC00B7", "criteria": "cpe:2.3:a:sap:cloud_sdk:*:*:*:*:*:*:*:*", "versionStartIncluding": "4.9.1", "versionEndExcluding": "4.10.0", "lastModified": "2026-12-08T03:24:02.697", "created": "2026-12-08T03:24:02.697", "status": "Active"}}
