@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "E90BEB60-E193-43A7-B912-D051AD8FF05E", "criteria": "cpe:2.3:a:microsoft:visual_studio_2026:*:*:*:*:*:*:*:*", "versionStartIncluding": "18.11.0", "versionEndExcluding": "18.11.4", "lastModified": "2026-12-08T19:47:18.003", "cpeLastModified": "2026-12-08T19:47:18.003", "created": "2026-12-08T19:47:18.003", "status": "Active"}}
