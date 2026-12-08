@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "26CE091A-5138-4926-A3FF-EF891A783D91", "criteria": "cpe:2.3:a:trustedfirmware:mbed_tls:*:*:*:*:*:*:*:*", "versionStartIncluding": "2.19.0", "versionEndIncluding": "3.6.5", "lastModified": "2026-12-08T14:50:24.740", "cpeLastModified": "2026-12-08T14:50:24.740", "created": "2026-12-08T14:50:24.740", "status": "Inactive"}}
