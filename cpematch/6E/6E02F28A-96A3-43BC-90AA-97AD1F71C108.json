@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "6E02F28A-96A3-43BC-90AA-97AD1F71C108", "criteria": "cpe:2.3:a:hitachi:jp1\\/automatic_job_management_system_3_agent:*:*:*:*:*:*:*:*", "versionStartIncluding": "13-00", "versionEndExcluding": "13-50-32", "lastModified": "2026-12-08T06:47:10.630", "created": "2026-12-08T06:47:10.630", "status": "Active"}}
