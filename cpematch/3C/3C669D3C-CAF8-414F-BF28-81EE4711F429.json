@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "3C669D3C-CAF8-414F-BF28-81EE4711F429", "criteria": "cpe:2.3:a:django-cms:django_cms:*:*:*:*:*:*:*:*", "versionStartIncluding": "5.1.0", "versionEndExcluding": "5.1.1", "lastModified": "2026-12-08T05:08:23.520", "created": "2026-12-08T05:08:23.520", "status": "Active"}}
