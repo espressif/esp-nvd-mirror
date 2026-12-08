@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "9273B596-7CC0-46FD-84E7-BE9DBB81BA7E", "criteria": "cpe:2.3:a:mongodb:node.js_driver:*:*:*:*:*:mongodb:*:*", "versionStartIncluding": "6.11.0", "versionEndIncluding": "6.22.0", "lastModified": "2026-12-08T16:33:25.680", "cpeLastModified": "2026-12-08T16:32:50.300", "created": "2026-12-08T16:32:50.300", "status": "Inactive"}}

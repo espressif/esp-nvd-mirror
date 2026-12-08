@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "285C5181-3BE6-44E4-B120-C4E78949D30D", "criteria": "cpe:2.3:o:fortinet:fortimanager:*:*:*:*:*:*:*:*", "versionStartIncluding": "7.4.0", "versionEndExcluding": "7.4.12", "lastModified": "2026-12-08T16:14:30.883", "created": "2026-12-08T16:14:30.883", "status": "Active"}}
