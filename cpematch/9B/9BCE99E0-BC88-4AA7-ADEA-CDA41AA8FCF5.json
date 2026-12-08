@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "9BCE99E0-BC88-4AA7-ADEA-CDA41AA8FCF5", "criteria": "cpe:2.3:a:hitachi:jp1\\/file_transmission_server\\/ftp:*:*:*:*:*:*:*:*", "versionStartIncluding": "11-00", "versionEndExcluding": "13-00-06", "lastModified": "2026-12-08T08:16:27.673", "created": "2026-12-08T08:16:27.673", "status": "Active"}}

@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "46F00ADF-CBA4-4FC8-A2A4-33A48206240A", "criteria": "cpe:2.3:a:hitachi:jp1\\/snmp_system_observer_agent_for_process:*:*:*:*:*:*:*:*", "versionStartIncluding": "11-00", "versionEndExcluding": "12-00-03", "lastModified": "2026-12-08T08:16:23.920", "created": "2026-12-08T08:16:23.920", "status": "Active"}}
