@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "1C55D2F5-2ED2-415A-BA7A-7ADEC6467DAA", "criteria": "cpe:2.3:a:microsoft:azure_nfs_mount_helper:*:*:*:*:*:*:*:*", "versionEndExcluding": "3.0.20", "lastModified": "2026-12-08T13:38:26.980", "created": "2026-12-08T13:38:26.980", "status": "Active"}}
