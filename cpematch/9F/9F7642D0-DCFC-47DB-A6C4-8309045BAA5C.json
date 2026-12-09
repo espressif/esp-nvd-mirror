@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "9F7642D0-DCFC-47DB-A6C4-8309045BAA5C", "criteria": "cpe:2.3:a:microsoft:microsoft.aspnetcore.signalr.common:*:*:*:*:*:.net:*:*", "versionStartIncluding": "9.0.0", "versionEndExcluding": "9.0.21", "lastModified": "2026-12-09T16:00:05.633", "cpeLastModified": "2026-12-09T16:00:05.633", "created": "2026-12-09T16:00:05.633", "status": "Active"}}
