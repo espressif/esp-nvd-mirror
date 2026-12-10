@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "DA2F5797-3E05-442D-AD9D-4395754E1B81", "criteria": "cpe:2.3:o:microsoft:azure_linux:*:*:*:*:*:*:*:*", "versionStartIncluding": "3.0", "versionEndExcluding": "3.0.20260923", "lastModified": "2026-12-10T15:32:40.947", "cpeLastModified": "2026-12-10T15:30:16.670", "created": "2026-12-10T15:30:16.670", "status": "Inactive"}}

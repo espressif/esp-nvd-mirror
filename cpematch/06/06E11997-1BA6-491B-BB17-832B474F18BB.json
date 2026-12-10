@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "06E11997-1BA6-491B-BB17-832B474F18BB", "criteria": "cpe:2.3:a:mongodb:mongodb.libmongocrypt:*:*:*:*:*:.net:*:*", "versionStartIncluding": "1.0.0", "versionEndIncluding": "1.12.0", "lastModified": "2026-12-10T15:30:05.783", "cpeLastModified": "2026-12-10T15:27:41.960", "created": "2026-12-10T15:27:41.960", "status": "Inactive"}}
