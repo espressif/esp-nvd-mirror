@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "724B1001-FCB7-48EF-96D1-8362F64D2595", "criteria": "cpe:2.3:o:paloaltonetworks:pan-os:*:*:*:*:*:*:*:*", "versionStartIncluding": "11.1.1", "versionEndExcluding": "11.1.4", "lastModified": "2026-12-10T16:43:08.163", "cpeLastModified": "2026-12-10T16:27:37.280", "created": "2026-12-10T16:27:37.280", "status": "Inactive"}}

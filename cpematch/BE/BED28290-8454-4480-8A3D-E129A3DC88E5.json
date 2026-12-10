@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "BED28290-8454-4480-8A3D-E129A3DC88E5", "criteria": "cpe:2.3:a:fortinet:fortianalyzer_cloud:*:*:*:*:*:*:*:*", "versionStartIncluding": "8.0.1", "versionEndExcluding": "8.0.3", "lastModified": "2026-12-10T17:27:04.960", "cpeLastModified": "2026-12-10T17:27:04.960", "created": "2026-12-10T17:27:04.960", "status": "Active"}}

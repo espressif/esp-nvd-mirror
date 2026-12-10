@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "9D72C500-D4BF-41A8-AEFE-ED92EA14660F", "criteria": "cpe:2.3:a:fortinet:fortianalyzer:*:*:*:*:*:*:*:*", "versionStartIncluding": "8.0.1", "versionEndExcluding": "8.0.3", "lastModified": "2026-12-10T17:27:04.960", "cpeLastModified": "2026-12-10T17:27:04.960", "created": "2026-12-10T17:27:04.960", "status": "Active"}}
