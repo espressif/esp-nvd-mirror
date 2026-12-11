@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "DD955E3C-C348-4AA9-807C-2A465AFB9A76", "criteria": "cpe:2.3:a:paloaltonetworks:idira_secrets_manager:*:*:*:*:*:*:*:*", "versionStartIncluding": "15.2.0", "versionEndExcluding": "15.2.1", "lastModified": "2026-12-11T15:25:09.730", "created": "2026-12-11T15:25:09.730", "status": "Active"}}
