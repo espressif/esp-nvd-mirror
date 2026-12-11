@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "15787AA3-D865-4845-BEFE-8D93663D2DAF", "criteria": "cpe:2.3:a:paloaltonetworks:idira_pam_self_hosted_password_vault_web_access_deployment_automation:*:*:*:*:*:*:*:*", "versionStartIncluding": "14.0.0", "versionEndExcluding": "14.0.11", "lastModified": "2026-12-11T16:22:33.270", "created": "2026-12-11T16:22:33.270", "status": "Active"}}

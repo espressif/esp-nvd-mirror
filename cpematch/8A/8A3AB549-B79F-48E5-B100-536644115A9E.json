@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "8A3AB549-B79F-48E5-B100-536644115A9E", "criteria": "cpe:2.3:a:microsoft:dotnet-sos:*:*:*:*:*:*:*:*", "versionStartIncluding": "1.0.3-preview5.19228.1", "versionEndExcluding": "10.0.745401", "lastModified": "2026-12-11T17:54:54.720", "created": "2026-12-11T17:54:54.720", "status": "Active"}}

@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "164BF8B5-0ED8-4EE1-BAC2-36405E26DE3F", "criteria": "cpe:2.3:a:paloaltonetworks:idira_pam_self_hosted_digital_vault:*:*:*:*:*:*:*:*", "versionStartIncluding": "14.6.0", "versionEndExcluding": "14.6.11", "lastModified": "2026-12-11T16:17:11.460", "created": "2026-12-11T16:17:11.460", "status": "Active"}}

@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "D0EC055D-0C64-4867-B60F-D40B8566EC04", "criteria": "cpe:2.3:a:microsoft:dotnet-dump:*:*:*:*:*:*:*:*", "versionStartIncluding": "1.0.3-preview5.19228.1", "versionEndExcluding": "10.0.745401", "lastModified": "2026-12-11T17:54:54.720", "created": "2026-12-11T17:54:54.720", "status": "Active"}}

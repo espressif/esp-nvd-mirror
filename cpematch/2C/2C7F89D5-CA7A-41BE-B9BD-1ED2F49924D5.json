@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "2C7F89D5-CA7A-41BE-B9BD-1ED2F49924D5", "criteria": "cpe:2.3:a:microsoft:dotnet-debugger-extensions:*:*:*:*:*:*:*:*", "versionStartIncluding": "8.0.550103", "versionEndExcluding": "10.0.745403", "lastModified": "2026-12-11T17:54:54.720", "created": "2026-12-11T17:54:54.720", "status": "Active"}}

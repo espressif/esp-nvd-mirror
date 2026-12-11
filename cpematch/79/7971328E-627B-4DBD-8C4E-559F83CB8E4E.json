@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "7971328E-627B-4DBD-8C4E-559F83CB8E4E", "criteria": "cpe:2.3:a:paloaltonetworks:idira_pam_self_hosted_privileged_session_manager_psm:*:*:*:*:*:*:*:*", "versionStartIncluding": "14.6.0", "versionEndExcluding": "14.6.6", "lastModified": "2026-12-11T16:19:08.700", "created": "2026-12-11T16:19:08.700", "status": "Active"}}

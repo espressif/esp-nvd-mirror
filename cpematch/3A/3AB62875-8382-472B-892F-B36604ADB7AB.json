@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "3AB62875-8382-472B-892F-B36604ADB7AB", "criteria": "cpe:2.3:a:microsoft:dotnet-debug:*:*:*:*:*:*:*:*", "versionStartIncluding": "0.0.710501", "versionEndExcluding": "0.0.745403", "lastModified": "2026-12-11T17:54:54.720", "created": "2026-12-11T17:54:54.720", "status": "Active"}}
