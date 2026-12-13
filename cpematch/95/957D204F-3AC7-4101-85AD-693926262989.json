@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "957D204F-3AC7-4101-85AD-693926262989", "criteria": "cpe:2.3:a:microsoft:azure_storage_blobs_client_library_for_.net:*:*:*:*:*:*:*:*", "versionStartIncluding": "12.0.0", "versionEndExcluding": "12.29.2", "lastModified": "2026-12-13T16:02:05.917", "created": "2026-12-13T16:02:05.917", "status": "Active"}}
