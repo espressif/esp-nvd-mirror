@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "0EEC2E49-6577-41C4-BD3E-797EF94135B7", "criteria": "cpe:2.3:a:microsoft:azure_arc__sql_server_extension:*:*:*:*:*:*:*:*", "versionEndExcluding": "1.1.3579.481", "lastModified": "2026-12-14T20:26:43.183", "cpeLastModified": "2026-12-14T20:26:43.183", "created": "2026-12-14T20:26:43.183", "status": "Active"}}
