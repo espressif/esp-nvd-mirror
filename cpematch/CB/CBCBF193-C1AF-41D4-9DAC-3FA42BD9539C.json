@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "CBCBF193-C1AF-41D4-9DAC-3FA42BD9539C", "criteria": "cpe:2.3:a:vitejs:vite:*:*:*:*:*:node.js:*:*", "versionStartIncluding": "8.2.0", "versionEndExcluding": "8.2.5", "lastModified": "2026-12-14T13:06:23.637", "cpeLastModified": "2026-12-14T13:06:23.637", "created": "2026-12-14T13:06:23.637", "status": "Active"}}
