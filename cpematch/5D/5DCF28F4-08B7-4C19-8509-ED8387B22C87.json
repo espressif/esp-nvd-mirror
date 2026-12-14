@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "5DCF28F4-08B7-4C19-8509-ED8387B22C87", "criteria": "cpe:2.3:a:microsoft:.net:*:*:*:*:*:*:*:*", "versionStartIncluding": "11.0.0-preview.1", "versionEndExcluding": "11.0.1", "lastModified": "2026-12-14T09:01:34.183", "created": "2026-12-14T09:01:34.183", "status": "Active"}}
