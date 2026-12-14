@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "06545F58-434F-433B-A6B7-EDA9C58F7562", "criteria": "cpe:2.3:a:paloaltonetworks:common_scripts:*:*:*:*:*:cortex_xsoar:*:*", "versionStartIncluding": "1.12.0", "versionEndExcluding": "1.12.33", "lastModified": "2026-12-14T19:58:44.137", "created": "2026-12-14T19:58:44.137", "status": "Active"}}
