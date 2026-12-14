@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "508BE155-6B45-4D7A-BEB0-160E1AD17AE1", "criteria": "cpe:2.3:a:microsoft:defender_for_identity:*:*:*:*:*:*:*:*", "versionStartIncluding": "1.0.0", "versionEndExcluding": "2.255.19347.63719", "lastModified": "2026-12-13T22:50:05.443", "created": "2026-12-13T22:50:05.443", "status": "Active"}}
