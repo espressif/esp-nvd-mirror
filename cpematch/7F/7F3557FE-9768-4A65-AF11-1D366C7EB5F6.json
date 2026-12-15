@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "7F3557FE-9768-4A65-AF11-1D366C7EB5F6", "criteria": "cpe:2.3:a:microsoft:identity_web:*:*:*:*:*:.net:*:*", "versionStartIncluding": "3.0.0", "versionEndExcluding": "3.16.0", "lastModified": "2026-12-15T18:31:23.997", "cpeLastModified": "2026-12-15T18:31:23.997", "created": "2026-12-15T18:31:23.997", "status": "Active"}}
