@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "84DAB861-6571-4722-821D-C8459D726682", "criteria": "cpe:2.3:a:microsoft:system.security.cryptography.cose:*:*:*:*:*:*:*:*", "versionStartIncluding": "1.0.0", "versionEndExcluding": "10.0.16", "lastModified": "2026-12-15T09:15:04.300", "created": "2026-12-15T09:15:04.300", "status": "Active"}}
