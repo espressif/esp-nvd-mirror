@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "F0CBFD39-5CEC-4BE8-B671-55EBFF13F8EF", "criteria": "cpe:2.3:a:microsoft:azure.storage.blobs:*:*:*:*:*:.net:*:*", "versionEndExcluding": "1", "lastModified": "2026-12-16T13:43:26.400", "created": "2026-12-16T13:38:18.327", "status": "Inactive"}}
