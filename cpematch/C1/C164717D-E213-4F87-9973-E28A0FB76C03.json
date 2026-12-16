@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "C164717D-E213-4F87-9973-E28A0FB76C03", "criteria": "cpe:2.3:a:veeam:veeam_service_provider_console:*:*:*:*:*:*:*:*", "versionStartIncluding": "9.0.0.29555", "versionEndExcluding": "9.3.0.35057", "lastModified": "2026-12-16T18:38:46.670", "cpeLastModified": "2026-12-16T18:38:46.670", "created": "2026-12-16T18:38:46.670", "status": "Active"}}

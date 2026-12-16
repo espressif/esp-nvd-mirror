@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "E456548F-0D16-435F-AF2D-EAF90F0C6734", "criteria": "cpe:2.3:a:microsoft:.net_sdk:11.0.100:rc3:*:*:*:*:*:*", "lastModified": "2026-12-16T19:27:17.307", "created": "2026-12-16T19:12:14.473", "status": "Active", "matches": [{"cpeName": "cpe:2.3:a:microsoft:.net_sdk:11.0.100:rc3:*:*:*:*:*:*", "cpeNameId": "ACA84B2F-0B00-4ADD-8B6F-E2E5765159A1"}]}}
