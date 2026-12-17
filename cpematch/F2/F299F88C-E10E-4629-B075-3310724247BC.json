@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "F299F88C-E10E-4629-B075-3310724247BC", "criteria": "cpe:2.3:a:microsoft:microsoft.azure.functions.worker.extensions.sql:*:*:*:*:*:.net:*:*", "versionEndExcluding": "3.1.549", "lastModified": "2026-12-17T19:32:45.917", "created": "2026-12-17T19:32:45.917", "status": "Active"}}

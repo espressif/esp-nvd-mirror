@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "8125C419-61E0-4F12-86D4-46D3F3EBB173", "criteria": "cpe:2.3:a:microsoft:microsoft.azure.webjobs.extensions.sql:*:*:*:*:*:.net:*:*", "versionEndExcluding": "3.1.549", "lastModified": "2026-12-17T19:29:38.397", "cpeLastModified": "2026-12-17T19:29:38.397", "created": "2026-12-17T19:29:38.397", "status": "Active"}}
