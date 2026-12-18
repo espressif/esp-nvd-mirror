@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "B41AE3A7-433E-4119-B56D-E68BF9D613D8", "criteria": "cpe:2.3:a:pingidentity:pingam:*:*:*:*:*:*:*:*", "versionStartIncluding": "8.0.0", "versionEndExcluding": "8.0.2", "lastModified": "2026-12-18T14:36:43.697", "created": "2026-12-18T14:36:43.697", "status": "Active"}}
