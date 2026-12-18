@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "B9EE6CF9-643E-4893-B4FB-75B540F90C02", "criteria": "cpe:2.3:a:microsoft:identity_manager:*:*:*:*:*:*:*:*", "versionStartIncluding": "1.0.0", "versionEndExcluding": "4.7.17.0", "lastModified": "2026-12-18T19:31:22.597", "created": "2026-12-18T19:31:22.597", "status": "Active"}}
