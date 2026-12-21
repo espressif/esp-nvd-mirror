@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "1EA7952C-68D7-4B5D-91CD-6FCA64F0CC5F", "criteria": "cpe:2.3:a:hpe:central:*:*:*:*:on-premises:*:*:*", "versionStartIncluding": "2.5.8.0", "versionEndExcluding": "2.5.8.13", "lastModified": "2026-12-21T18:27:42.370", "cpeLastModified": "2026-12-21T18:27:42.370", "created": "2026-12-21T18:27:42.370", "status": "Active"}}

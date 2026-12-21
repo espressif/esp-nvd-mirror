@@ -1,10 +1,10 @@
 {
     "vulnerabilities": {
-        "lastModStartDate": "2026-12-21T15:46:50.900+00:00",
-        "lastModEndDate": "2026-12-21T18:01:26.277+00:00"
+        "lastModStartDate": "2026-12-21T18:01:26.277+00:00",
+        "lastModEndDate": "2026-12-21T20:03:18.147+00:00"
     },
     "matchStrings": {
-        "lastModStartDate": "2026-12-21T16:02:37.127+00:00",
-        "lastModEndDate": "2026-12-21T18:01:19.953+00:00"
+        "lastModStartDate": "2026-12-21T18:01:19.953+00:00",
+        "lastModEndDate": "2026-12-21T19:08:55.060+00:00"
     }
 }
