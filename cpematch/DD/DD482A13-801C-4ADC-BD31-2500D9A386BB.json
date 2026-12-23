@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "DD482A13-801C-4ADC-BD31-2500D9A386BB", "criteria": "cpe:2.3:a:splunk:splunk:*:*:*:*:enterprise:*:*:*", "versionStartIncluding": "10.6.0", "versionEndExcluding": "10.6.1", "lastModified": "2026-12-23T19:18:06.520", "created": "2026-12-23T19:18:06.520", "status": "Active"}}

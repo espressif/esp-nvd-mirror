@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "BC307669-F8BA-49FF-A3BF-C84B310FEF87", "criteria": "cpe:2.3:a:openidentityplatform:openam:*:*:*:*:*:*:*:*", "versionStartIncluding": "16.1.2", "versionEndExcluding": "16.1.3", "lastModified": "2026-12-23T18:12:12.910", "cpeLastModified": "2026-12-23T18:12:12.910", "created": "2026-12-23T18:12:12.910", "status": "Active"}}

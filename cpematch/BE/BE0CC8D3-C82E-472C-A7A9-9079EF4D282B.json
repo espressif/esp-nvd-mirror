@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "BE0CC8D3-C82E-472C-A7A9-9079EF4D282B", "criteria": "cpe:2.3:a:forgerock:directory_services:*:*:*:*:*:*:*:*", "versionStartIncluding": "5.1.2", "versionEndExcluding": "5.2.0", "lastModified": "2026-12-23T18:14:02.767", "created": "2026-12-23T18:14:02.767", "status": "Active"}}
