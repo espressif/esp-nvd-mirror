@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "FE9BB1A0-98B7-42CC-8966-0B9BF4177071", "criteria": "cpe:2.3:a:eclipse:vert.x_json_schema:*:*:*:*:*:*:*:*", "versionStartIncluding": "5.0.0", "versionEndExcluding": "5.1.10", "lastModified": "2026-12-23T20:27:18.530", "created": "2026-12-23T20:27:18.530", "status": "Active"}}

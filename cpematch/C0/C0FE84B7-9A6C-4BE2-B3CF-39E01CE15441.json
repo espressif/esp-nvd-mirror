@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "C0FE84B7-9A6C-4BE2-B3CF-39E01CE15441", "criteria": "cpe:2.3:a:eclipse:vertx-pg-client:*:*:*:*:*:*:*:*", "versionStartIncluding": "5.0.0", "versionEndExcluding": "5.1.10", "lastModified": "2026-12-23T20:26:01.413", "created": "2026-12-23T20:26:01.413", "status": "Active"}}
