@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "96B2A02E-4C94-420C-9665-7F7734D5D2FA", "criteria": "cpe:2.3:a:apollographql:apollo_router:*:*:*:*:*:*:*:*", "versionStartIncluding": "2.11.0", "versionEndExcluding": "2.16.1", "lastModified": "2026-12-23T17:09:21.640", "created": "2026-12-23T17:09:21.640", "status": "Active"}}
