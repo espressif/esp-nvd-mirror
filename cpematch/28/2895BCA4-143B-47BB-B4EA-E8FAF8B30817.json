@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "2895BCA4-143B-47BB-B4EA-E8FAF8B30817", "criteria": "cpe:2.3:a:tibco:spotfire_on_kubernetes:*:*:*:*:*:*:*:*", "versionStartIncluding": "7.0.0", "versionEndExcluding": "7.1.0", "lastModified": "2026-12-24T06:23:39.247", "created": "2026-12-24T06:23:39.247", "status": "Active"}}

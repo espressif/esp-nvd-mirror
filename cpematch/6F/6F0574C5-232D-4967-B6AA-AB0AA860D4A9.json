@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "6F0574C5-232D-4967-B6AA-AB0AA860D4A9", "criteria": "cpe:2.3:a:haxx:curl:*:*:*:*:*:*:*:*", "versionStartIncluding": "8.23.0", "versionEndExcluding": "8.24.0", "lastModified": "2026-12-24T06:57:53.907", "created": "2026-12-24T06:57:53.907", "status": "Active"}}
