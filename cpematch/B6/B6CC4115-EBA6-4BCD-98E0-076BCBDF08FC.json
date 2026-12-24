@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "B6CC4115-EBA6-4BCD-98E0-076BCBDF08FC", "criteria": "cpe:2.3:a:process-one:ejabberd:*:*:*:*:*:*:*:*", "versionStartIncluding": "18.1.0", "versionEndExcluding": "26.12.0", "lastModified": "2026-12-24T18:16:16.890", "created": "2026-12-24T18:16:16.890", "status": "Active"}}

@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "4D88A5BF-E122-4F29-8A22-D4A17C1805CA", "criteria": "cpe:2.3:a:microsoft:microsoft.powershell.platyps:*:*:*:*:*:*:*:*", "versionStartIncluding": "1.0.0", "versionEndExcluding": "1.0.4", "lastModified": "2026-12-24T19:17:16.390", "created": "2026-12-24T19:07:41.477", "status": "Inactive"}}

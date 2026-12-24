@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "D241DEC2-CC2D-47FC-9053-E5887FA5858F", "criteria": "cpe:2.3:a:microfocus:identity_manager:*:*:*:*:*:*:*:*", "versionStartIncluding": "4.9.0", "versionEndExcluding": "4.10.2.0400", "lastModified": "2026-12-24T18:16:45.470", "created": "2026-12-24T18:16:45.470", "status": "Active"}}
