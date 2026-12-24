@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "F207AF83-9E9C-491C-A891-B07127B6769C", "criteria": "cpe:2.3:a:haxx:curl:*:*:*:*:*:wolfssl:*:*", "versionStartIncluding": "8.17.0", "versionEndExcluding": "8.20.3", "lastModified": "2026-12-24T17:40:38.653", "created": "2026-12-24T17:40:38.653", "status": "Active"}}
