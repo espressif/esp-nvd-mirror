@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "2990B93E-A1D7-4075-AF04-987E374F3A6C", "criteria": "cpe:2.3:o:ibm:powervm_hypervisor:*:*:*:*:*:*:*:*", "versionStartIncluding": "fw1120.00", "versionEndExcluding": "fw1120.03", "lastModified": "2026-12-24T01:02:03.160", "created": "2026-12-24T01:02:03.160", "status": "Active"}}
