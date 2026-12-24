@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "E8D3399F-0AA5-4973-8704-8EFCC13FE265", "criteria": "cpe:2.3:a:grafana:grafana:*:*:*:*:*:*:*:*", "versionStartIncluding": "13.3.0", "versionEndExcluding": "13.3.3", "lastModified": "2026-12-24T05:06:08.810", "created": "2026-12-24T05:06:08.810", "status": "Active"}}
