@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "59BAC608-DB6A-48D9-BB99-FE7EE410029F", "criteria": "cpe:2.3:a:apache:druid:*:*:*:*:*:*:*:*", "versionStartIncluding": "37.0.0", "versionEndExcluding": "39.0.0", "lastModified": "2026-12-24T10:07:20.513", "created": "2026-12-24T10:07:20.513", "status": "Active"}}
