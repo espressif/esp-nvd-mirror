@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "95B81B89-13A1-4A24-BC2C-A25B5359D649", "criteria": "cpe:2.3:a:apache:spamassassin:*:*:*:*:*:*:*:*", "versionStartIncluding": "4.0.2", "versionEndExcluding": "4.0.3", "lastModified": "2026-12-25T07:27:22.367", "created": "2026-12-25T07:27:22.367", "status": "Active"}}
