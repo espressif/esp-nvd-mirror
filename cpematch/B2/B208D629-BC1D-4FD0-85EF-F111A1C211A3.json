@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "B208D629-BC1D-4FD0-85EF-F111A1C211A3", "criteria": "cpe:2.3:a:cpan:time_zone:*:*:*:*:*:*:*:*", "versionStartIncluding": "2.34_02", "versionEndExcluding": "2.36", "lastModified": "2026-12-25T21:52:08.457", "created": "2026-12-25T21:52:08.457", "status": "Active"}}
