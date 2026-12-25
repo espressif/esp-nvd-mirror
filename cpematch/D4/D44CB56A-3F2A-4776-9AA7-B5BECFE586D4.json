@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "D44CB56A-3F2A-4776-9AA7-B5BECFE586D4", "criteria": "cpe:2.3:a:konghq:kong:*:*:*:*:*:*:*:*", "versionStartIncluding": "2.13.0", "versionEndExcluding": "2.13.12", "lastModified": "2026-12-25T17:31:30.217", "created": "2026-12-25T17:31:30.217", "status": "Active"}}

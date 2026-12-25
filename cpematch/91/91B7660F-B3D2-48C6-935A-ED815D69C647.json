@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "91B7660F-B3D2-48C6-935A-ED815D69C647", "criteria": "cpe:2.3:a:grafana:datadog_datasource_plugin:*:*:*:*:*:*:*:*", "versionStartIncluding": "3.14.0", "versionEndExcluding": "3.17.12", "lastModified": "2026-12-25T16:05:26.140", "created": "2026-12-25T16:05:26.140", "status": "Active"}}
