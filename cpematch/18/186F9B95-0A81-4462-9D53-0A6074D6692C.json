@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "186F9B95-0A81-4462-9D53-0A6074D6692C", "criteria": "cpe:2.3:a:kubernetes:kube-controller-manager:*:*:*:*:*:*:*:*", "versionStartIncluding": "1.36.0", "versionEndExcluding": "1.36.8", "lastModified": "2026-12-26T15:14:26.433", "created": "2026-12-26T15:14:26.433", "status": "Active"}}
