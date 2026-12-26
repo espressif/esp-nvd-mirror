@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "F29D1C12-05CB-4B6F-8682-BAD3C87B3B9C", "criteria": "cpe:2.3:a:kubernetes:kube-apiserver:*:*:*:*:*:*:*:*", "versionStartIncluding": "1.11.0", "versionEndExcluding": "1.35.0", "lastModified": "2026-12-26T03:49:10.597", "created": "2026-12-26T03:49:10.597", "status": "Active"}}

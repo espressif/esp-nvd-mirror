@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "5F46659D-C92D-44A0-9C3C-8C6914C45E73", "criteria": "cpe:2.3:a:kubernetes:client-go:*:*:*:*:*:*:*:*", "versionStartIncluding": "0.36.0", "versionEndExcluding": "0.36.8", "lastModified": "2026-12-26T03:49:10.597", "created": "2026-12-26T03:49:10.597", "status": "Active"}}

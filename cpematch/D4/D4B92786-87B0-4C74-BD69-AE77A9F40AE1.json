@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "D4B92786-87B0-4C74-BD69-AE77A9F40AE1", "criteria": "cpe:2.3:a:posit:shiny_for_r:*:*:*:*:*:*:*:*", "versionStartIncluding": "0.1.5", "versionEndExcluding": "1.16.0", "lastModified": "2026-12-26T02:36:32.130", "created": "2026-12-26T02:36:32.130", "status": "Active"}}
