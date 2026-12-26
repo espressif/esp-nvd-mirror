@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "282D7DCD-4049-40F2-A753-9BA7DAFCDE31", "criteria": "cpe:2.3:a:solarwinds:observability_self-hosted:*:*:*:*:*:*:*:*", "versionStartIncluding": "4.2.0", "versionEndIncluding": "5.3.0", "lastModified": "2026-12-26T19:44:53.250", "created": "2026-12-26T19:44:53.250", "status": "Active"}}

@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "B374FABA-C973-4541-B451-989B365D0DCF", "criteria": "cpe:2.3:a:freedesktop:gst-plugins-good:*:*:*:*:*:*:*:*", "versionStartIncluding": "1.20.0", "versionEndExcluding": "1.28.10", "lastModified": "2026-12-26T18:08:52.980", "created": "2026-12-26T18:08:52.980", "status": "Active"}}
