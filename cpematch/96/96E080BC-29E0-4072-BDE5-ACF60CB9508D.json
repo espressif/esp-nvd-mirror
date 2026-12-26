@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "96E080BC-29E0-4072-BDE5-ACF60CB9508D", "criteria": "cpe:2.3:a:redhat:quay:*:*:*:*:*:*:*:*", "versionStartIncluding": "5.0.0", "versionEndExcluding": "5.0.1", "lastModified": "2026-12-26T11:43:39.313", "created": "2026-12-26T11:43:39.313", "status": "Active"}}

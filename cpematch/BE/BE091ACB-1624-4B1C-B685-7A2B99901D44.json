@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "BE091ACB-1624-4B1C-B685-7A2B99901D44", "criteria": "cpe:2.3:a:lfprojects:valkey:*:*:*:*:*:*:*:*", "versionStartIncluding": "9.2.0-rc1", "versionEndExcluding": "9.2.2", "lastModified": "2026-12-26T11:37:11.630", "created": "2026-12-26T11:37:11.630", "status": "Active"}}
