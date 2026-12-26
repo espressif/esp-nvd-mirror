@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "E008D741-641A-4BA0-AC43-A63CCF1792EE", "criteria": "cpe:2.3:a:google:managed_service_for_apache_spark:*:*:*:*:*:*:*:*", "versionEndExcluding": "2026-11-06", "lastModified": "2026-12-26T13:19:40.490", "created": "2026-12-26T13:19:40.490", "status": "Active"}}
