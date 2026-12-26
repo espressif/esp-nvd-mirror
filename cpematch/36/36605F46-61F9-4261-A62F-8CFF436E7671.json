@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "36605F46-61F9-4261-A62F-8CFF436E7671", "criteria": "cpe:2.3:a:samba:samba:*:*:*:*:*:*:*:*", "versionStartIncluding": "4.25.0", "versionEndExcluding": "4.25.4", "lastModified": "2026-12-26T08:22:04.913", "created": "2026-12-26T08:22:04.913", "status": "Active"}}
