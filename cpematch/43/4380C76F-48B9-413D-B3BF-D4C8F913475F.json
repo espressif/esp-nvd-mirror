@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "4380C76F-48B9-413D-B3BF-D4C8F913475F", "criteria": "cpe:2.3:a:oracle:text:*:*:*:*:*:oracle_database_server:*:*", "versionStartIncluding": "23.4.0", "versionEndIncluding": "23.26.4", "lastModified": "2026-12-27T05:59:17.853", "created": "2026-12-27T05:59:17.853", "status": "Active"}}
