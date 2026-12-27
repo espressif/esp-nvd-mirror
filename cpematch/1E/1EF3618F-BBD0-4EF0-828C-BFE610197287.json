@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "1EF3618F-BBD0-4EF0-828C-BFE610197287", "criteria": "cpe:2.3:a:erlang:erlang\\/otp:*:*:*:*:*:*:*:*", "versionStartIncluding": "14.2.5.3", "versionEndExcluding": "15.0", "lastModified": "2026-12-27T19:44:53.577", "created": "2026-12-27T19:44:53.577", "status": "Active"}}
