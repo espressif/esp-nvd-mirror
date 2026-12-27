@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "DCB96DB9-5A93-4B3E-9F22-DAC6DD634B16", "criteria": "cpe:2.3:a:ibm:contextforge_mcp_gateway:*:*:*:*:*:*:*:*", "versionStartIncluding": "1.0.0", "versionEndExcluding": "1.1.2", "lastModified": "2026-12-27T20:10:51.270", "created": "2026-12-27T20:10:51.270", "status": "Active"}}

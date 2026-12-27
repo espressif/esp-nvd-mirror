@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "2EF1896B-8F37-492B-B780-B46D35F0A0BD", "criteria": "cpe:2.3:a:ibm:netezza:*:*:*:*:*:*:*:*", "versionStartIncluding": "11.3.0.2-if2", "versionEndIncluding": "11.3.1.5", "lastModified": "2026-12-27T21:36:44.840", "created": "2026-12-27T21:36:44.840", "status": "Active"}}

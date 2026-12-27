@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "D63BD7BE-EE8C-4CED-A9B0-C7F609E56FB4", "criteria": "cpe:2.3:a:ibm:netezza_appliance_cyclops:*:*:*:*:*:*:*:*", "versionStartIncluding": "11.3.0.2-if2", "versionEndIncluding": "11.3.1.5", "lastModified": "2026-12-27T20:57:58.577", "created": "2026-12-27T20:57:58.577", "status": "Active"}}
