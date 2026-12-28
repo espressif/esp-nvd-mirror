@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "3D4A8040-9AEA-4BA7-B215-221B01C5C85C", "criteria": "cpe:2.3:a:openstack:skyline-apiserver:*:*:*:*:*:*:*:*", "versionStartIncluding": "8.0.0", "versionEndExcluding": "8.0.1", "lastModified": "2026-12-28T13:40:33.360", "created": "2026-12-28T13:40:33.360", "status": "Active"}}
