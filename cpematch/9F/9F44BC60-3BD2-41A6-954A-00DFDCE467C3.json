@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "9F44BC60-3BD2-41A6-954A-00DFDCE467C3", "criteria": "cpe:2.3:a:watchguard:watchguard_system_manager:*:*:*:*:*:*:*:*", "versionStartIncluding": "12.0", "versionEndExcluding": "2026.5", "lastModified": "2026-12-27T22:05:06.773", "created": "2026-12-27T22:05:06.773", "status": "Active"}}
