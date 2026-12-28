@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "DB7ADEC7-7542-43CC-8A29-D52614DF5539", "criteria": "cpe:2.3:a:cirrus-link:mqtt_transmission_3_4_x:*:*:*:*:*:ignition:*:*", "versionStartIncluding": "3.4.6", "versionEndIncluding": "3.4.12", "lastModified": "2026-12-28T01:49:57.710", "created": "2026-12-28T01:49:57.710", "status": "Active"}}

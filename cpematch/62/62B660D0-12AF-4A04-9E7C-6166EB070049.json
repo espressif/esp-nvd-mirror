@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "62B660D0-12AF-4A04-9E7C-6166EB070049", "criteria": "cpe:2.3:a:cirrus-link:google_cloud_injector:*:*:*:*:*:ignition:*:*", "versionStartIncluding": "5.0.0", "versionEndExcluding": "5.0.5", "lastModified": "2026-12-28T01:49:57.710", "created": "2026-12-28T01:49:57.710", "status": "Active"}}

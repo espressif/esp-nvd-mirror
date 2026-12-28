@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "C4F403CD-9A55-45C3-B5BE-A9B69BAD2085", "criteria": "cpe:2.3:a:avaya:aura_device_services:*:*:*:*:*:*:*:*", "versionStartIncluding": "10.2.0.0", "versionEndIncluding": "10.2.1.4", "lastModified": "2026-12-28T01:16:03.973", "created": "2026-12-28T01:16:03.973", "status": "Active"}}
