@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "64923A45-7D83-4282-B907-FC973F16A762", "criteria": "cpe:2.3:a:apache:camel_kamelets:*:*:*:*:*:*:*:*", "versionStartIncluding": "4.4.0", "versionEndExcluding": "4.24.0", "lastModified": "2026-12-28T14:55:13.117", "created": "2026-12-28T14:55:13.117", "status": "Active"}}

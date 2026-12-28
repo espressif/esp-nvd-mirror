@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "7620A597-4CAA-49F0-9BAE-F4A41010AF22", "criteria": "cpe:2.3:a:haproxy:haproxy:*:*:*:*:*:*:*:*", "versionStartIncluding": "3.5", "versionEndExcluding": "3.5.2", "lastModified": "2026-12-28T15:18:08.490", "created": "2026-12-28T15:18:08.490", "status": "Active"}}
