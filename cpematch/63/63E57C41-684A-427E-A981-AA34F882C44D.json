@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "63E57C41-684A-427E-A981-AA34F882C44D", "criteria": "cpe:2.3:a:node-semver_project:node-semver:*:*:*:*:*:*:*:*", "versionStartIncluding": "6.0.0", "versionEndExcluding": "6.3.2", "lastModified": "2026-12-29T20:57:39.730", "created": "2026-12-29T20:57:39.730", "status": "Active"}}
