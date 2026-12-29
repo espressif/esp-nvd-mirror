@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "EFF180A9-8BE7-4B09-B55D-2AC2898DAF63", "criteria": "cpe:2.3:a:posit:quarto_cli:*:*:*:*:*:*:*:*", "versionStartIncluding": "1.12", "versionEndExcluding": "1.12.4 pre-release", "lastModified": "2026-12-29T10:05:54.153", "created": "2026-12-29T10:05:54.153", "status": "Active"}}
