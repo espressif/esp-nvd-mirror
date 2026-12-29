@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "0C7016DF-5D2A-4CC3-8CB8-81D31CE3FDDD", "criteria": "cpe:2.3:o:arista:danz_monitoring_fabric_analytics_node:*:*:*:*:*:*:*:*", "versionStartIncluding": "8.6.0", "versionEndIncluding": "8.6.3", "lastModified": "2026-12-29T17:11:42.980", "created": "2026-12-29T17:11:42.980", "status": "Active"}}

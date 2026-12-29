@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "6CDE96A7-3675-470B-94B8-6FF5A685FDE7", "criteria": "cpe:2.3:o:arista:dmf_recorder_node:*:*:*:*:*:*:*:*", "versionStartIncluding": "8.5.0", "versionEndIncluding": "8.5.3", "lastModified": "2026-12-29T17:47:51.177", "created": "2026-12-29T17:47:51.177", "status": "Active"}}
