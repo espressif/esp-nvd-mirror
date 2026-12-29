@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "594B9EC8-ACC6-4E1A-8891-924234B5724D", "criteria": "cpe:2.3:a:glpi-project:genericobject:*:*:*:*:*:glpi:*:*", "versionStartIncluding": "2.12.0", "versionEndExcluding": "2.14.15", "lastModified": "2026-12-29T19:03:59.440", "cpeLastModified": "2026-12-29T19:03:59.440", "created": "2026-12-29T19:03:59.440", "status": "Active"}}
