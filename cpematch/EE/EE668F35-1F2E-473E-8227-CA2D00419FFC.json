@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "EE668F35-1F2E-473E-8227-CA2D00419FFC", "criteria": "cpe:2.3:a:apache:karaf:*:*:*:*:*:*:*:*", "versionStartIncluding": "4.5.0", "versionEndExcluding": "4.5.1", "lastModified": "2026-12-29T08:53:21.080", "created": "2026-12-29T08:53:21.080", "status": "Active"}}
