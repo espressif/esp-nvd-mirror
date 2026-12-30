@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "D80A04DB-7A4B-435F-B3C1-9C59AF09ADF7", "criteria": "cpe:2.3:a:tanium:patch:*:*:*:*:*:*:*:*", "versionStartIncluding": "3.34.0", "versionEndExcluding": "3.34.638", "lastModified": "2026-12-30T18:06:20.383", "created": "2026-12-30T18:06:20.383", "status": "Active"}}
