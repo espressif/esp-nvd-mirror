@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "3610EA57-3951-4D10-B2AE-E8701DE5D11E", "criteria": "cpe:2.3:a:vertx-mail-client_project:vertx-mail-client:*:*:*:*:*:*:*:*", "versionStartIncluding": "4.0.0", "versionEndExcluding": "4.5.38", "lastModified": "2026-12-30T20:35:21.513", "created": "2026-12-30T20:35:21.513", "status": "Active"}}
