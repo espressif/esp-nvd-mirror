@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "65D1D443-4E87-468A-8A3A-ED9067C2865B", "criteria": "cpe:2.3:a:file_path_project:file_path:*:*:*:*:*:*:*:*", "versionStartIncluding": "2.12_008", "versionEndExcluding": "2.21", "lastModified": "2026-12-30T08:01:46.420", "created": "2026-12-30T08:01:46.420", "status": "Active"}}
