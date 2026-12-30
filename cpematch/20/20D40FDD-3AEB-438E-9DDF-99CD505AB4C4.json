@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "20D40FDD-3AEB-438E-9DDF-99CD505AB4C4", "criteria": "cpe:2.3:a:tanium:endpoint_configuration_toolset_solution:*:*:*:*:*:*:*:*", "versionStartIncluding": "1.59.0", "versionEndExcluding": "1.59.57", "lastModified": "2026-12-30T17:16:30.277", "created": "2026-12-30T17:16:30.277", "status": "Active"}}
