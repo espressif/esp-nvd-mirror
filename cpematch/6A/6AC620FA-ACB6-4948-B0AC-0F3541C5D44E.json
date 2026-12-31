@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "6AC620FA-ACB6-4948-B0AC-0F3541C5D44E", "criteria": "cpe:2.3:a:mattermost:mattermost:*:*:*:*:*:*:*:*", "versionStartIncluding": "11.11.0", "versionEndExcluding": "11.11.5", "lastModified": "2026-12-31T12:47:21.327", "created": "2026-12-31T12:47:21.327", "status": "Active"}}

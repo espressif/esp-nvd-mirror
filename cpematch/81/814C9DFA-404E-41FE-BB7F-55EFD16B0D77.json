@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "814C9DFA-404E-41FE-BB7F-55EFD16B0D77", "criteria": "cpe:2.3:a:mattermost:mattermost:*:*:*:*:*:*:*:*", "versionStartIncluding": "11.7.0", "versionEndExcluding": "11.7.16", "lastModified": "2026-12-31T12:47:21.327", "created": "2026-12-31T12:47:21.327", "status": "Active"}}
