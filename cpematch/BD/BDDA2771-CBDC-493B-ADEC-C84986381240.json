@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "BDDA2771-CBDC-493B-ADEC-C84986381240", "criteria": "cpe:2.3:a:fasterxml:jackson:*:*:*:*:*:*:*:*", "versionStartIncluding": "3.2.0", "versionEndExcluding": "3.3.1", "lastModified": "2026-12-31T18:16:42.147", "created": "2026-12-31T18:16:42.147", "status": "Active"}}
