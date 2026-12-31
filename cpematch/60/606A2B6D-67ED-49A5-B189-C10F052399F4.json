@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "606A2B6D-67ED-49A5-B189-C10F052399F4", "criteria": "cpe:2.3:a:openvpn:openvpn:*:*:*:*:*:*:*:*", "versionStartIncluding": "2.7_alpha1", "versionEndExcluding": "2.7.10", "lastModified": "2026-12-31T14:20:47.193", "created": "2026-12-31T14:20:47.193", "status": "Active"}}
