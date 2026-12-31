@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "E1002EDF-423E-45CB-B717-E97ACF50AAA4", "criteria": "cpe:2.3:a:apache:airflow_providers_huggingface:*:*:*:*:*:*:*:*", "versionEndExcluding": "0.1.1", "lastModified": "2026-12-30T23:11:40.530", "created": "2026-12-30T23:11:40.530", "status": "Active"}}
