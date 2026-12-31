@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "C7D76087-7CC1-4218-B246-BD5ECAED3B15", "criteria": "cpe:2.3:a:ffmpeg:ffmpeg:*:*:*:*:*:*:*:*", "versionStartExcluding": "9.0.3", "versionEndExcluding": "9.1", "lastModified": "2026-12-31T07:51:59.630", "created": "2026-12-31T07:51:59.630", "status": "Active"}}
