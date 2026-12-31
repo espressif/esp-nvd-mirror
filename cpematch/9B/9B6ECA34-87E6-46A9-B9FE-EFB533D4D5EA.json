@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "9B6ECA34-87E6-46A9-B9FE-EFB533D4D5EA", "criteria": "cpe:2.3:a:okta:okta-sdk-nodejs:*:*:*:*:*:*:*:*", "versionStartIncluding": "0.1.0", "versionEndExcluding": "8.4.0", "lastModified": "2026-12-31T08:20:50.477", "created": "2026-12-31T08:20:50.477", "status": "Active"}}
