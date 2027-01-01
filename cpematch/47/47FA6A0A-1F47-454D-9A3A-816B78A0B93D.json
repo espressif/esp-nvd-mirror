@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "47FA6A0A-1F47-454D-9A3A-816B78A0B93D", "criteria": "cpe:2.3:a:hasura:graphql_engine:*:*:*:*:*:*:*:*", "versionStartIncluding": "v2024.11.05", "versionEndExcluding": "v2026.07.15", "lastModified": "2027-01-01T07:15:07.503", "created": "2027-01-01T07:15:07.503", "status": "Active"}}
