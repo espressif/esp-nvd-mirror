@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "DEFB0C44-4A53-4CEC-AC6B-0F0C1ACCE6D1", "criteria": "cpe:2.3:a:nodejs:nodejs:*:*:*:*:*:*:*:*", "versionStartIncluding": "24.0.0", "versionEndExcluding": "24.24.0", "lastModified": "2026-12-31T22:59:35.327", "created": "2026-12-31T22:59:35.327", "status": "Active"}}
