@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "037392A6-7F0C-4021-8C44-C48250C88086", "criteria": "cpe:2.3:a:openstack:mistral:*:*:*:*:*:*:*:*", "versionStartIncluding": "22.0.0", "versionEndExcluding": "22.0.1", "lastModified": "2027-01-01T13:30:08.723", "created": "2027-01-01T13:30:08.723", "status": "Active"}}
