@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "3C25B57D-0C56-4C42-AFCB-DB4590730E84", "criteria": "cpe:2.3:a:phoenixframework:phoenix_live_view:*:*:*:*:*:*:*:*", "versionStartIncluding": "1.0.10", "versionEndExcluding": "1.0.22", "lastModified": "2027-01-01T16:50:08.867", "created": "2027-01-01T16:50:08.867", "status": "Active"}}
