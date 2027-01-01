@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "45DDAF4C-E347-4ADD-842B-FA8ED6881C36", "criteria": "cpe:2.3:a:posit:rstudio_server:*:*:*:*:*:*:*:*", "versionStartIncluding": "1.3.959", "versionEndExcluding": "2026.12", "lastModified": "2027-01-01T01:20:33.580", "created": "2027-01-01T01:20:33.580", "status": "Active"}}
