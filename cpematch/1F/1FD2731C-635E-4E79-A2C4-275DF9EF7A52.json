@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "1FD2731C-635E-4E79-A2C4-275DF9EF7A52", "criteria": "cpe:2.3:a:ribose:rnp:*:*:*:*:*:*:*:*", "versionStartExcluding": "0.18.1", "versionEndExcluding": "0.19.0", "lastModified": "2027-01-01T11:51:56.907", "created": "2027-01-01T11:51:56.907", "status": "Active"}}
