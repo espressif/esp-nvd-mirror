@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "2F7CBEDB-31C1-4F5F-8FA0-136F6EB5DF66", "criteria": "cpe:2.3:a:goteleport:teleport:*:*:*:*:*:*:*:*", "versionStartIncluding": "15.4.0", "versionEndExcluding": "17.7.30", "lastModified": "2027-01-01T08:49:27.460", "created": "2027-01-01T08:49:27.460", "status": "Active"}}
