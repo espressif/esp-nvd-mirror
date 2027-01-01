@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "74395E15-B977-4966-9E0D-25E12C2BFAF5", "criteria": "cpe:2.3:a:mongodb:spark_connector:*:*:*:*:*:*:*:*", "versionEndExcluding": "11.1.1", "lastModified": "2027-01-01T03:17:41.660", "created": "2027-01-01T03:17:41.660", "status": "Active"}}
