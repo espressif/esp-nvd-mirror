@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "CDA2FC02-8478-465C-B020-F73705AAF493", "criteria": "cpe:2.3:a:solace:pubsub\\+:*:*:*:*:*:*:*:*", "versionStartIncluding": "9.4.0.78", "versionEndExcluding": "10.8.1.638", "lastModified": "2027-01-01T23:28:10.767", "created": "2027-01-01T23:28:10.767", "status": "Active"}}

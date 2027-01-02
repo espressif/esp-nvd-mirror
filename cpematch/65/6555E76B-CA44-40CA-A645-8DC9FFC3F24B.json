@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "6555E76B-CA44-40CA-A645-8DC9FFC3F24B", "criteria": "cpe:2.3:a:enterprisedb:repmgr:*:*:*:*:*:*:*:*", "versionStartIncluding": "4.0.0", "versionEndExcluding": "5.5.2", "lastModified": "2027-01-01T19:21:15.950", "created": "2027-01-01T19:21:15.950", "status": "Active"}}

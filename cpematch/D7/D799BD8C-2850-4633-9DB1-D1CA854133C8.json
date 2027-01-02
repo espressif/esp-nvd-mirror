@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "D799BD8C-2850-4633-9DB1-D1CA854133C8", "criteria": "cpe:2.3:a:webform_project:webform:*:*:*:*:*:drupal:*:*", "versionStartIncluding": "6.x-2.0", "versionEndExcluding": "6.x-2.13", "lastModified": "2027-01-01T19:49:09.447", "created": "2027-01-01T19:49:09.447", "status": "Active"}}
